@@ -107,9 +107,6 @@ Git • GitHub • VS Code • Jupyter Notebook
 
 ## 🤝 Connect With Me
 
-📧 **Email**  
-**himanshigarg10377@gmail.com**
-
 💼 **LinkedIn**  
 https://www.linkedin.com/in/himanshi10377
 
